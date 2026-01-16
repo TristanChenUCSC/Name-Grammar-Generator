@@ -2,10 +2,17 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Name Grammar Generator</title>
+    <title>Weapon Name Generator</title>
 </head>
 <body>
     <script src="src/grammar.js"></script>
-    <h1>Name Grammar Generator</h1>
+    <h1>Weapon Name Generator</h1>
+    <label for="toneSelect">Select Tone:</label>
+    <select id="toneSelect">
+        <option value="evil">Evil</option>
+        <option value="silly">Silly</option>
+    </select>
+    <input type="button" value="Generate Name" onclick="handleGenerateName()"/>
+    <ul id="output"></ul>
 </body>
 </html>
